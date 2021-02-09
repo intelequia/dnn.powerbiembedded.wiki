@@ -1,6 +1,5 @@
 # Overview
 [Introduction][intro]
-
 [Master accounts and service principals][credentials]
 
 # Links
