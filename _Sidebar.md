@@ -1,9 +1,9 @@
 # Overview
-[Introduction][intro]
-[Master accounts and service principals][credentials]
+* [Introduction][intro]
+* [Master accounts and service principals][credentials]
 
 # Links
-[Resources][resources]
+* [Resources][resources]
 
 
 [intro]: Home.md
