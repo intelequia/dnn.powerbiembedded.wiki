@@ -1,7 +1,3 @@
-# DNN PowerBI Embedded module
-
-A set of modules to embed PowerBI Embedded dashboards and reports into a DNN Platform installation.
-
 ## Introduction
 
 In business environments where you need to offer a business intelligence solution based on data, dashboards and reports, one of the first tools that comes to mind is [PowerBI](https://powerbi.microsoft.com/). Then you realize that you would like those reports to be available embedded within your own application instead of having to license all users because of permissions and sharing restrictions.
