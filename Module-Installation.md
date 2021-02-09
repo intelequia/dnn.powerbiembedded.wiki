@@ -15,4 +15,4 @@ Follow these steps to get the DNN Power BI Embedded module installed on your DNN
 Once finished and after reloading the page, you will see a new menu on the Settings page called DNN Power BI Embedded
 
 # Next steps
-After installing the module, continue [integrating an existing Power BI workspace by registering it](Integrate-an-existing-Power-BI-workspace.md). 
+After installing the module, continue by [integrating an existing Power BI workspace by registering it](Integrate-an-existing-Power-BI-workspace.md). 
