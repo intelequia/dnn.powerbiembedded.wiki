@@ -1,5 +1,5 @@
 # Overview
-* [Introduction][intro]
+* [Introduction](Home.md)
 * [Master accounts and service principals][credentials]
 * [Set up your Power BI embedding environment][setupworkspace]
 * [Register the workspace on DNN][registerworkspace]
