@@ -20,3 +20,10 @@ Master accounts come with a limited number of "embed tokens" that should be suff
   ]
 }
 ```
+
+## Production environments and service principals
+As commented above, Microsoft recommends to use service principals for production environments. To create a service principal for a production environment:
+1. Follow the steps described at https://docs.microsoft.com/en-us/power-bi/developer/embedded/embed-service-principal
+2. Change through the DNN Power BI Embedded workspace settings, the credetials type from Master User to Service Principal, and enter the Application Id and Secret from the previous step
+
+Service principals will only work with workspaces running on a Premium/Embedded capacity, so if the Power BI Embedded capacity is paused, you will get an error when trying to render a embedded report. 
