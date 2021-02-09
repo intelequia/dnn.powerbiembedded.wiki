@@ -6,7 +6,7 @@
 
 # Links
 * [Resources][resources]
-* [Intro](https://github.com/intelequia/dnn.powerbiembedded/wiki/Home.md)
+* [Intro](https://github.com/intelequia/dnn.powerbiembedded/wiki/blobs/master/Home.md)
 
 [intro]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Home.md
 [resources]: Resources.md
