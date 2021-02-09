@@ -5,7 +5,7 @@ Need help? Check out Microsoft's [troubleshooting guide](https://go.microsoft.co
 
 [**LAUNCH THE ASSISTANT >**](https://app.powerbi.com/embedsetup/appownsdata)
 
-# Step 1
+
 
 
 
