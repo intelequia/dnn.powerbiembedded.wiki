@@ -6,9 +6,8 @@
 ### Setup
 * [Master accounts and service principals][credentials]
 * [Set up your Power BI embedding environment][setupworkspace]
-* [Register the workspace on DNN][registerworkspace]
 * [Module installation][moduleinstall]
-* [Workspace registration][workspaceregistration]
+* [Register a workspace on DNN][registerworkspace]
 
 ### Links
 * [Resources][resources]
@@ -19,4 +18,3 @@
 [setupworkspace]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Set-up-your-Power-BI-embedding-environment
 [registerworkspace]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Register-the-workspace-on-DNN
 [moduleinstall]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Module-Installation
-[workspaceregistration]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Integrate-an-existing-Power-BI-workspace
