@@ -1,5 +1,5 @@
 ## Videos
-* [**DEMO VIDEO**](https://www.youtube.com/watch?v=kZzKFqyt88w): For a quick overview of the module working on DNN Platform(https://www.youtube.com/watch?v=kZzKFqyt88w). 
+* [**DEMO VIDEO**](https://www.youtube.com/watch?v=kZzKFqyt88w): For a quick overview of the module working on DNN Platform
 * [Power BI Embedded playground](https://www.youtube.com/watch?v=U3qeQRwWhRc)
 
 ## Power BI documentation
