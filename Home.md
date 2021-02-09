@@ -17,10 +17,10 @@ For a quick overview, check this [demo video](https://www.youtube.com/watch?v=kZ
 Reference architecture of a DNN portal deployed on Azure, using App Service and SQL Database under platform as a service. The module is compatible with the use of [Azure AD](https://github.com/davidjrh/dnn.azureadprovider), [Azure AD B2C](https://github.com/intelequia/dnn.azureadb2cprovider) or other authentication providers. Report usage information is sent to Application Insights if the [DNN Application Insights module](https://github.com/davidjrh/dnn.appinsights) is also installed. 
 
 
-![Portal architecture](https://github.com/intelequia/dnn.powerbiembedded/blob/master/docs/images/Architecture.png  "Portal architecture")
+![Portal architecture](images/Architecture.png  "Portal architecture")
 
 ## Screenshots
-![Screenshot 1](https://github.com/intelequia/dnn.powerbiembedded/blob/master/docs/images/Screenshot1.png "Screenshot 1")
-![Screenshot 2](https://github.com/intelequia/dnn.powerbiembedded/blob/master/docs/images/Screenshot2.png "Screenshot 2")
-![Screenshot 3](https://github.com/intelequia/dnn.powerbiembedded/blob/master/docs/images/Screenshot3.png "Screenshot 3")
-![Screenshot 4](https://github.com/intelequia/dnn.powerbiembedded/blob/master/docs/images/Screenshot4.png "Screenshot 4")
+![Screenshot 1](images/Screenshot1.png "Screenshot 1")
+![Screenshot 2](images/Screenshot2.png "Screenshot 2")
+![Screenshot 3](images/Screenshot3.png "Screenshot 3")
+![Screenshot 4](images/Screenshot4.png "Screenshot 4")
