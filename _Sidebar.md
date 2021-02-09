@@ -1,4 +1,4 @@
-# Overview
+# Setup
 * [Introduction][intro]
 * [Master accounts and service principals][credentials]
 * [Set up your Power BI embedding environment][setupworkspace]
