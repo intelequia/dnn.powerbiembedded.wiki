@@ -27,3 +27,6 @@ As commented above, Microsoft recommends to use service principals for productio
 2. Change through the DNN Power BI Embedded workspace settings, the credetials type from Master User to Service Principal, and enter the Application Id and Secret from the previous step
 
 Service principals will only work with workspaces running on a Premium/Embedded capacity, so if the Power BI Embedded capacity is paused, you will get an error when trying to render a embedded report. 
+
+# Next steps
+Now that you understand the difference between master accounts and service principals, let's continue with the [Set up your Power BI embedding environment](Set-up-your-Power-BI-embedding-environment.md)
