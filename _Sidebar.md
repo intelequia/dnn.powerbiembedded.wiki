@@ -6,9 +6,8 @@
 
 # Links
 * [Resources][resources]
-* [Intro](https://github.com/intelequia/dnn.powerbiembedded/wiki/blobs/master/Home.md)
 
-[intro]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Home.md
+[intro]: https://github.com/intelequia/dnn.powerbiembedded/wiki/
 [resources]: Resources.md
 [credentials]: Master-accounts-and-service-principals.md
 [setupworkspace]: Set-up-your-Power-BI-embedding-environment.md
