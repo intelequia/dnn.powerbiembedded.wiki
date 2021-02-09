@@ -6,6 +6,8 @@ It gets even more interesting when your application is used by thousands of user
 
 The DNN PowerBI Embedded module allows you to embed PowerBI reports and dashboards into your DNN website and secure the access to the reports by using DNN users and roles, including role security level and lots of rich features without the need of coding the PowerBI Embedded integration. 
 
+For a quick overview, check this [demo video](https://www.youtube.com/watch?v=kZzKFqyt88w). 
+
 ## Requirements
 * **DNN Platform 9.4.3 or later**
 * PowerBI account for development and test
