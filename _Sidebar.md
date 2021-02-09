@@ -4,7 +4,7 @@
 * [What is Power BI Embedded in DNN?][intro]
 
 ### Setup
-* [Module installation]()
+* [Module installation][moduleinstall]
 * [Master accounts and service principals][credentials]
 * [Set up your Power BI embedding environment][setupworkspace]
 * [Register the workspace on DNN][registerworkspace]
@@ -14,6 +14,7 @@
 
 [intro]: https://github.com/intelequia/dnn.powerbiembedded/wiki/
 [resources]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Resources
-[credentials]: Master-accounts-and-service-principals.md
-[setupworkspace]: Set-up-your-Power-BI-embedding-environment.md
-[registerworkspace]: Register-the-workspace-on-DNN.md
+[credentials]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Master-accounts-and-service-principals
+[setupworkspace]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Set-up-your-Power-BI-embedding-environment
+[registerworkspace]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Register-the-workspace-on-DNN
+[moduleinstall]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Module-Installation
