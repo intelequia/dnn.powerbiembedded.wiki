@@ -17,7 +17,8 @@
 * [Datasource scheduler module][scheduler]
 * [Refresh history module][history]
   
-### Links
+### Other
+* [Multilanguage support][multilanguage]
 * [Resources][resources]
 
 [intro]: https://github.com/intelequia/dnn.powerbiembedded/wiki/
@@ -32,3 +33,4 @@
 [contentview]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Content-view-module
 [scheduler]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Datasource-scheduler-module
 [history]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Refresh-history-module
+[multilanguage]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Multilanguage-support.md
