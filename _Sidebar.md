@@ -21,16 +21,16 @@
 * [Multilanguage support][multilanguage]
 * [Resources][resources]
 
-[intro]: https://github.com/intelequia/dnn.powerbiembedded/wiki/
-[resources]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Resources
-[credentials]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Master-accounts-and-service-principals
-[setupworkspace]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Set-up-your-Power-BI-embedding-environment
-[moduleinstall]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Module-Installation
-[registerworkspace]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Register-the-workspace-on-DNN
-[accesspermissions]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Add-access-permissions-to-a-workspace-and-elements
-[deployingcomponents]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Deploying-components-to-the-portal
-[listview]: https://github.com/intelequia/dnn.powerbiembedded/wiki/List-view-module
-[contentview]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Content-view-module
-[scheduler]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Datasource-scheduler-module
-[history]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Refresh-history-module
+[intro]: Home
+[resources]: Resources
+[credentials]: Master-accounts-and-service-principals
+[setupworkspace]: Set-up-your-Power-BI-embedding-environment
+[moduleinstall]: Module-Installation
+[registerworkspace]: Register-the-workspace-on-DNN
+[accesspermissions]: Add-access-permissions-to-a-workspace-and-elements
+[deployingcomponents]: Deploying-components-to-the-portal
+[listview]: List-view-module
+[contentview]: Content-view-module
+[scheduler]: Datasource-scheduler-module
+[history]: Refresh-history-module
 [multilanguage]: Multilanguage-support
