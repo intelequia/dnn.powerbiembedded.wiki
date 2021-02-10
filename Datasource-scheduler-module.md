@@ -1,4 +1,4 @@
-This contro is currently under development. Come back later!
+This control is currently under development. Come back later!
 
 # Next steps
 For more details on the controls, see:
