@@ -34,7 +34,7 @@ On the control advanced settings, you can find these other settings:
 * **Fullscreen visible**: show/hides the fullscreen icon on the toolbar
 * **Reset to defaults visible**: show/hides the reset to default icon on the toolbar
 
-### Row level security
+### Row level security (RLS)
 You can pass a value to the report by selecting one of the following values from the dropdown, so report authors can use the same report and deliver the [Row Level Security feature](https://docs.microsoft.com/en-us/power-bi/admin/service-admin-rls) by filtering the data with this parameter with the `username()` DAX function. 
 
 The options are:
