@@ -6,3 +6,4 @@ For more details on the controls, see:
 * [Content view module](Content-view-module.md)
 * [Datasource scheduler module](Datasource-scheduler-module.md)
 * [Refresh history module](Refresh-history-module.md "Refresh history module")
+[test](Refresh-history-module.md)
