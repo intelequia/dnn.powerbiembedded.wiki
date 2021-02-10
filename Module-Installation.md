@@ -17,4 +17,4 @@ Once finished and after reloading the page, you will see a new menu on the Setti
 ![Menu](images/LeftMenu.png "Menu")
 
 # Next steps
-After installing the module, continue by [integrating an existing Power BI workspace by registering it](https://github.com/intelequia/dnn.powerbiembedded/wiki/Register-the-workspace-on-DNN). 
+After installing the module, continue by [integrating an existing Power BI workspace by registering it](Register-the-workspace-on-DNN). 

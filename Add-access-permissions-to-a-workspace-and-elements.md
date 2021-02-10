@@ -3,7 +3,7 @@ After registering a workspace, the next step is to specify the user permissions 
 ![Workspace permissions](images/WorkspacePermissions.png "Workspace permissions")
 
 ## Workspace permissions
-By default, only portal admins can access the contents of a registered workspace. The permissions specified on the PowerBI.com portal has nothing to do with the permissions when embedding a Power BI report. The unique permission you have to setup on the PowerBI.com portal is to allow the "Master User" or "Service Principal" used when [registering the workspace](Register-the-workspace-on-DNN.md) to access the workspace and its contents.
+By default, only portal admins can access the contents of a registered workspace. The permissions specified on the PowerBI.com portal has nothing to do with the permissions when embedding a Power BI report. The unique permission you have to setup on the PowerBI.com portal is to allow the "Master User" or "Service Principal" used when [registering the workspace](Register-the-workspace-on-DNN) to access the workspace and its contents.
 
 The advantage of using the DNN user and roles to assign permissions on the reports, is that you can setup your own user base stored on the DNN portal. This extends the posibilities to customize and extend the permissions model without adding custom code in combination with the ability of using 3rd party authentication providers such as the [DNN Azure AD B2C](https://github.com/intelequia/dnn.azureadb2cprovider).
 
@@ -18,9 +18,9 @@ If you are interested on using your Azure AD internal users to build an in-compa
 
 # Next steps
 Once you have registered a workspace and given permissions to its contents, the next step is to start adding components to the portal. Continue with:
-* [Deploying components to the portal](Deploying-components-to-the-portal.md)
-* [List view module](List-view-module.md)
-* [Content view module](Content-view-module.md)
-* [Datasource scheduler module](Datasource-scheduler-module.md)
-* [Refresh history module](Refresh-history-module.md)
+* [Deploying components to the portal](Deploying-components-to-the-portal)
+* [List view module](List-view-module)
+* [Content view module](Content-view-module)
+* [Datasource scheduler module](Datasource-scheduler-module)
+* [Refresh history module](Refresh-history-module)
 

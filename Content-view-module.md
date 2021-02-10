@@ -4,18 +4,18 @@ The content view module has been designed to cover two different scenarios:
 * Using it to show a specific report item on a page
 
 ## Generic content scenario
-When using the [list view control](List-view-module.md), the links rendered on the items link to the "Content Page URL" specified on the [workspace registration settings](Register-the-workspace-on-DNN.md). To achieve the behavior of showing the content of selected link, just [drop a content view control](Deploying-components-to-the-portal.md) on that page. No other action is needed, because the control will render the report contents that the list view control specified in the query string. 
+When using the [list view control](List-view-module), the links rendered on the items link to the "Content Page URL" specified on the [workspace registration settings](Register-the-workspace-on-DNN). To achieve the behavior of showing the content of selected link, just [drop a content view control](Deploying-components-to-the-portal) on that page. No other action is needed, because the control will render the report contents that the list view control specified in the query string. 
 
 ![Content view control](images/Screenshot1.png)
 
 ## Specific report scenario
-If you are authoring a custom page and you want to embed a report in a specific placeholder, [drop a content view control](Deploying-components-to-the-portal.md) on it and open the advanced settings of the control to:
+If you are authoring a custom page and you want to embed a report in a specific placeholder, [drop a content view control](Deploying-components-to-the-portal) on it and open the advanced settings of the control to:
 
 1. Select the **PowerBI Embedded Content View Settings** tab
 2. On the Workspace settings section, select the Workspace containing the desired report
 3. On the Content item dropdown, select the report
 
-The rendered report will be the one selected on these settings, independently of the query string passed to the page. The user browsing the page will need access to the report to be able to see it, so for example, if you want to embed the report on a public page for unathenticated users, you need to specify the view permission to the "All Users" role through the [permissions management](Add-access-permissions-to-a-workspace-and-elements.md). 
+The rendered report will be the one selected on these settings, independently of the query string passed to the page. The user browsing the page will need access to the report to be able to see it, so for example, if you want to embed the report on a public page for unathenticated users, you need to specify the view permission to the "All Users" role through the [permissions management](Add-access-permissions-to-a-workspace-and-elements). 
 
 ![Content view workspace settings](images/ContentViewWorkspaceSettings.png)
 
@@ -45,7 +45,7 @@ The options are:
 
 # Next steps
 For more details on the controls, see:
-* [List view module](List-view-module.md)
-* [Content view module](Content-view-module.md)
-* [Datasource scheduler module](Datasource-scheduler-module.md)
-* [Refresh history module](Refresh-history-module.md)
+* [List view module](List-view-module)
+* [Content view module](Content-view-module)
+* [Datasource scheduler module](Datasource-scheduler-module)
+* [Refresh history module](Refresh-history-module)

@@ -12,7 +12,7 @@ As result, you will get these items to be used later when registering the worksp
 ![Portal architecture](images/CreateAppWorkspace.png  "Portal architecture")
 
 ## Next steps
-Once you have setup the development environment, continue by [registering the workspace on DNN](Register-the-workspace-on-DNN.md).
+Once you have setup the development environment, continue by [registering the workspace on DNN](Register-the-workspace-on-DNN).
 
 
 

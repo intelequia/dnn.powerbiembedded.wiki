@@ -1,6 +1,6 @@
 The list view module (named "Power BI Embedded Content View" on the add module window), shows the list of items that the current user can see. If the user can access more than one workspace, the list is headed by a dropdown allowing to select the workspace.
 
-The control renders a list of items linking to the "Content Page URL" specified on the [workspace registration settings](Register-the-workspace-on-DNN.md), passing the report/dashboard ID in the query string. 
+The control renders a list of items linking to the "Content Page URL" specified on the [workspace registration settings](Register-the-workspace-on-DNN), passing the report/dashboard ID in the query string. 
 
 ![List view items](images/ListViewItems.png)
 
@@ -35,6 +35,6 @@ With some modifications, you can mimic the list of contents shown on the PowerBI
 
 # Next steps
 For other controls see:
-* [Content view module](Content-view-module.md)
-* [Datasource scheduler module](Datasource-scheduler-module.md)
-* [Refresh history module](Refresh-history-module.md)
+* [Content view module](Content-view-module)
+* [Datasource scheduler module](Datasource-scheduler-module)
+* [Refresh history module](Refresh-history-module)
