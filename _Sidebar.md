@@ -8,6 +8,7 @@
 * [Set up your Power BI embedding environment][setupworkspace]
 * [Module installation][moduleinstall]
 * [Register a workspace on DNN][registerworkspace]
+* [Add access permissions to a workspace and elements](accesspermissions)
 
 ### Links
 * [Resources][resources]
@@ -18,3 +19,4 @@
 [setupworkspace]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Set-up-your-Power-BI-embedding-environment
 [moduleinstall]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Module-Installation
 [registerworkspace]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Register-the-workspace-on-DNN
+[accesspermissions]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Add-access-permissions-to-a-workspace-and-elements)
