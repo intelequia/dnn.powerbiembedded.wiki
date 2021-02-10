@@ -8,7 +8,7 @@
 * [Set up your Power BI embedding environment][setupworkspace]
 * [Module installation][moduleinstall]
 * [Register a workspace on DNN][registerworkspace]
-* [Add access permissions to a workspace and elements](accesspermissions)
+* [Add access permissions to a workspace and elements][accesspermissions]
 
 ### Links
 * [Resources][resources]
