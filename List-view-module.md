@@ -23,7 +23,7 @@ The following HTML fragment can be used as reference:
     <div class="reportsSection">
         <h4>Reports</h4>
         <ul>
-            <li class="normal"><a href="reports?reportId=yyy">US Sales Analysis</a></li>
+            <li class="normal active"><a href="reports?reportId=yyy">US Sales Analysis</a></li>
         </ul>
     </div>
 </div>
