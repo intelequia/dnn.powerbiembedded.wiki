@@ -10,6 +10,13 @@
 * [Register a workspace on DNN][registerworkspace]
 * [Add access permissions to a workspace and elements][accesspermissions]
 
+### Content modules
+* [Deploying components to the portal][deployingcomponents]
+* [List view module][listview]
+* [Content view module][contentview]
+* [Datasource scheduler module][scheduler]
+* [Refresh history module][history]
+  
 ### Links
 * [Resources][resources]
 
@@ -20,3 +27,8 @@
 [moduleinstall]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Module-Installation
 [registerworkspace]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Register-the-workspace-on-DNN
 [accesspermissions]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Add-access-permissions-to-a-workspace-and-elements
+[deployingcomponents]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Deploying-components-to-the-portal
+[listview]: https://github.com/intelequia/dnn.powerbiembedded/wiki/List-view-module
+[contentview]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Content-view-module
+[scheduler]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Datasource-scheduler-module
+[history]: https://github.com/intelequia/dnn.powerbiembedded/wiki/Refresh-history-module
