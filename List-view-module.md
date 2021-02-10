@@ -32,3 +32,9 @@ The following HTML fragment can be used as reference:
 With some modifications, you can mimic the list of contents shown on the PowerBI.com portal as shown below.
 
 ![List view theming](images/ListViewTheming.png)
+
+# Next steps
+For other controls see:
+* [Content view module](Content-view-module.md)
+* [Datasource scheduler module](Datasource-scheduler-module.md)
+* [Refresh history module](Refresh-history-module.md)
