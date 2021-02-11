@@ -6,7 +6,7 @@ Master accounts come with a limited number of "embed tokens" that should be suff
 **Tip**: You can check the % of the usage of tokens on your master account so you can have an idea on where you stand using [Get Available Features API](https://docs.microsoft.com/en-us/rest/api/power-bi/availablefeatures/getavailablefeatures) call.
 
 `GET https://api.powerbi.com/v1.0/myorg/availableFeatures`
-```
+```json
 {
   "features": [
     {
