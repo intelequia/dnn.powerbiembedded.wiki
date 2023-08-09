@@ -29,6 +29,7 @@ On the control advanced settings, you can find these other settings:
 * **Nav pane visible**: shows/hides the nav pane
 * **Override visual header**: allows to override the visual header visibility specified when authoring the report
 * **Visual header visible**: shows/hides the visual headers if the override visual header is checked
+* **Hide Visualizers and Data when editing**: shows/hides the visualizers and data panes when editing the report
 * **Toolbar visible**: shows/hides the toolbar with the refresh visual icon
 * **Print visible**: shows/hides the print icon on the toolbar
 * **Fullscreen visible**: show/hides the fullscreen icon on the toolbar
