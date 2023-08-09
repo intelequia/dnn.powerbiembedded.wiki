@@ -16,6 +16,7 @@
 * [Content view module][contentview]
 * [Datasource scheduler module][scheduler]
 * [Refresh history module][history]
+* [Entering edit mode][edit]
   
 ### Other
 * [Multilanguage support][multilanguage]
@@ -34,3 +35,4 @@
 [scheduler]: Datasource-scheduler-module
 [history]: Refresh-history-module
 [multilanguage]: Multilanguage-support
+[edit]: Entering-edit-mode
