@@ -38,3 +38,4 @@
 [history]: Refresh-history-module
 [multilanguage]: Multilanguage-support
 [edit]: Entering-Edit-mode
+[RLS-Configuration]: RLS-Configuration
