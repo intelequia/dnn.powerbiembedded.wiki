@@ -140,7 +140,7 @@ public class MyCustomRlsExtension : IRlsCustomExtension
 
 **Configuration Value**: `MyNamespace.MyCustomRlsExtension, MyAssembly`
 
-**For detailed implementation examples, see [RLS Custom Extension Examples](RLS-Examples.md)**
+**For detailed implementation examples, see [RLS Custom Extension Examples](Custom-RLS-Extension-Examples)**
 
 ## Best Practices
 
