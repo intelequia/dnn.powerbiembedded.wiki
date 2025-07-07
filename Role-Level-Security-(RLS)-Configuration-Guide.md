@@ -279,4 +279,3 @@ Since DNN user roles are always passed to Power BI, you need to configure your P
 - **Version 1.0.23**: Added RLS extensibility library support
 - **Latest**: Enhanced RLS functionality with improved error handling and caching
 
-For more information, see the [project's release notes](../src/DotNetNuke.PowerBI/ReleaseNotes.txt).
