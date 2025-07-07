@@ -1,5 +1,3 @@
-# Role Level Security (RLS) Configuration Guide
-
 ## Overview
 
 Role Level Security (RLS) in the DNN Power BI Embedded module allows you to control data access at the user level by passing user-specific identifiers to Power BI reports. This ensures that users only see data relevant to their roles, departments, or specific business context.
