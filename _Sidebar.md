@@ -9,6 +9,7 @@
 * [Module installation][moduleinstall]
 * [Register a workspace on DNN][registerworkspace]
 * [Add access permissions to a workspace and elements][accesspermissions]
+* [RLS Configuration][RLS-Configuration]
 
 ### Content modules
 * [Deploying components to the portal][deployingcomponents]
