@@ -10,7 +10,7 @@
 * [Register a workspace on DNN][registerworkspace]
 * [Add access permissions to a workspace and elements][accesspermissions]
 * [Row Level Security (RLS) configuration guide][RLS-Configuration]
-* [Custom RLS Extension Examples][Custom-RLS-Extension-Samples]
+* [Custom RLS Extension Examples][Custom-RLS-Extension-Examples]
 
 ### Content modules
 * [Deploying components to the portal][deployingcomponents]
@@ -40,4 +40,4 @@
 [multilanguage]: Multilanguage-support
 [edit]: Entering-Edit-mode
 [RLS-Configuration]: Role-Level-Security-(RLS)-Configuration-Guide
-[Custom-RLS-Extension-Samples]: Custom-RLS-Extension-Samples
+[Custom-RLS-Extension-Examples]: Custom-RLS-Extension-Examples
