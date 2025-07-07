@@ -1,5 +1,3 @@
-# Custom RLS Extension Examples
-
 This document provides examples of how to implement custom RLS (Role Level Security) extensions for the DNN Power BI Embedded module.
 
 ## ⚠️ Important: DNN User Roles Are Always Passed Automatically
