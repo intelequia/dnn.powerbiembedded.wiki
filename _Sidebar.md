@@ -9,7 +9,7 @@
 * [Module installation][moduleinstall]
 * [Register a workspace on DNN][registerworkspace]
 * [Add access permissions to a workspace and elements][accesspermissions]
-* [RLS Configuration][RLS-Configuration]
+* [Row Level Security (RLS) configuration guide][RLS-Configuration]
 
 ### Content modules
 * [Deploying components to the portal][deployingcomponents]
@@ -38,4 +38,4 @@
 [history]: Refresh-history-module
 [multilanguage]: Multilanguage-support
 [edit]: Entering-Edit-mode
-[RLS-Configuration]: RLS-Configuration
+[RLS-Configuration]: Role-Level-Security-(RLS)-Configuration-Guide
