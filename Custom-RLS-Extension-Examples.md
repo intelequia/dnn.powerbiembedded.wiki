@@ -301,4 +301,4 @@ public class ConfigurableRlsExtension : IRlsCustomExtension
 
 4. **RLS Not Working**: Verify that the returned value matches what's expected in your Power BI dataset.
 
-For more information, see the main [RLS Configuration Guide](RLS-Configuration.md).
+For more information, see the main [RLS Configuration Guide](Role-Level-Security-(RLS)-Configuration-Guide.md).
